@@ -1,0 +1,9 @@
+{
+  "weekend": ["sat", "sun"],
+  "holidays": ["2026-12-25", "2027-01-01"],
+  "notices": [
+    {"id":"supplier-renewal","event":"2027-01-04","offset":-5,"unit":"business","roll":"none"},
+    {"id":"workspace-review","event":"2027-01-03","offset":-2,"unit":"calendar","roll":"previous"},
+    {"id":"weekend-check","event":"2027-01-03","offset":0,"unit":"business","roll":"next"}
+  ]
+}
